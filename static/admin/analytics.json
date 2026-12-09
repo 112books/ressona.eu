@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-08T22:40:27.240822Z",
+  "generated": "2026-12-09T22:49:12.285783Z",
   "period": {
-    "start": "2025-12-08",
-    "end": "2026-12-08"
+    "start": "2025-12-09",
+    "end": "2026-12-09"
   },
-  "total": 1806,
+  "total": 1810,
   "total_unique": 0,
   "hits_by_day": [
     {
@@ -670,6 +670,10 @@
     {
       "date": "2026-12-07",
       "count": 11
+    },
+    {
+      "date": "2026-12-08",
+      "count": 4
     }
   ],
   "hits": [
@@ -679,7 +683,7 @@
     },
     {
       "path": "/en/resources/circus-schools-europe",
-      "count": 106
+      "count": 107
     },
     {
       "path": "/#que-fem",
@@ -695,7 +699,7 @@
     },
     {
       "path": "/en/resources/summer-masterclasses-music-europe",
-      "count": 60
+      "count": 61
     },
     {
       "path": "/#com-treballem",
@@ -727,7 +731,7 @@
     },
     {
       "path": "/en/resources/linkedin-artists",
-      "count": 34
+      "count": 35
     },
     {
       "path": "/en/#quisom",
@@ -795,11 +799,11 @@
     }
   ],
   "by_lang": {
-    "en": 811
+    "en": 815
   },
   "by_section": {
     "inici": 450,
-    "resources": 583,
+    "resources": 587,
     "#que-fem": 132,
     "#per-qui": 108,
     "#quisom": 93,
@@ -968,7 +972,8 @@
       "2026-12-04": 2,
       "2026-12-05": 2,
       "2026-12-06": 1,
-      "2026-12-07": 1
+      "2026-12-07": 1,
+      "2026-12-08": 1
     },
     "/#que-fem": {
       "2026-06-18": 5,
@@ -1133,7 +1138,8 @@
       "2026-11-29": 1,
       "2026-11-30": 2,
       "2026-12-01": 1,
-      "2026-12-07": 3
+      "2026-12-07": 3,
+      "2026-12-08": 1
     },
     "/#com-treballem": {
       "2026-06-18": 3,
@@ -1389,7 +1395,8 @@
       "2026-11-28": 1,
       "2026-12-01": 2,
       "2026-12-02": 1,
-      "2026-12-07": 1
+      "2026-12-07": 1,
+      "2026-12-08": 1
     },
     "/en/#quisom": {
       "2026-06-18": 1,
@@ -1964,6 +1971,13 @@
       "2026-11-20": 1,
       "2026-11-21": 2
     },
+    "/en/resources/visual-identity-artist": {
+      "2026-09-22": 1,
+      "2026-11-19": 1,
+      "2026-11-20": 1,
+      "2026-11-21": 1,
+      "2026-12-08": 1
+    },
     "/en/resources/music-architecture-buildings-sound": {
       "2026-09-17": 1,
       "2026-09-24": 1,
@@ -2013,12 +2027,6 @@
       "2026-10-30": 1,
       "2026-11-06": 1,
       "2026-11-12": 1
-    },
-    "/en/resources/visual-identity-artist": {
-      "2026-09-22": 1,
-      "2026-11-19": 1,
-      "2026-11-20": 1,
-      "2026-11-21": 1
     },
     "/en/resources/classical-music-opera-europe": {
       "2026-08-27": 1,
@@ -2281,7 +2289,8 @@
       "2026-12-04": 2,
       "2026-12-05": 2,
       "2026-12-06": 5,
-      "2026-12-07": 10
+      "2026-12-07": 10,
+      "2026-12-08": 4
     },
     "inici": {
       "2026-06-12": 9,
@@ -2787,12 +2796,12 @@
     {
       "name": "Chrome",
       "id": "Chrome",
-      "count": 1345
+      "count": 1346
     },
     {
       "name": "Safari",
       "id": "Safari",
-      "count": 718
+      "count": 719
     },
     {
       "name": "Firefox",
@@ -2814,12 +2823,12 @@
     {
       "name": "macOS",
       "id": "macOS",
-      "count": 905
+      "count": 906
     },
     {
       "name": "Windows",
       "id": "Windows",
-      "count": 553
+      "count": 554
     },
     {
       "name": "Android",
@@ -2846,7 +2855,7 @@
     {
       "name": "desktop",
       "id": "desktop",
-      "count": 1203
+      "count": 1205
     },
     {
       "name": "phone",
@@ -2941,9 +2950,9 @@
       "count": 18
     },
     {
-      "name": "Poland",
-      "id": "PL",
-      "count": 16
+      "name": "Sweden",
+      "id": "SE",
+      "count": 17
     }
   ],
   "refs": [
@@ -2955,7 +2964,7 @@
     {
       "name": "Google",
       "id": "Google",
-      "count": 347
+      "count": 350
     },
     {
       "name": "chatgpt.com",
