@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-19T22:36:54.905505Z",
+  "generated": "2026-12-20T01:29:47.992865Z",
   "period": {
-    "start": "2025-12-19",
-    "end": "2026-12-19"
+    "start": "2025-12-20",
+    "end": "2026-12-20"
   },
-  "total": 1852,
+  "total": 1854,
   "total_unique": 0,
   "hits_by_day": [
     {
@@ -714,6 +714,10 @@
     {
       "date": "2026-12-18",
       "count": 7
+    },
+    {
+      "date": "2026-12-19",
+      "count": 2
     }
   ],
   "hits": [
@@ -723,7 +727,7 @@
     },
     {
       "path": "/en/resources/circus-schools-europe",
-      "count": 118
+      "count": 120
     },
     {
       "path": "/#que-fem",
@@ -839,11 +843,11 @@
     }
   ],
   "by_lang": {
-    "en": 847
+    "en": 849
   },
   "by_section": {
     "inici": 456,
-    "resources": 619,
+    "resources": 621,
     "#que-fem": 133,
     "#per-qui": 108,
     "#quisom": 93,
@@ -1024,7 +1028,8 @@
       "2026-12-14": 1,
       "2026-12-15": 2,
       "2026-12-17": 1,
-      "2026-12-18": 2
+      "2026-12-18": 2,
+      "2026-12-19": 2
     },
     "/#que-fem": {
       "2026-06-18": 5,
@@ -2374,7 +2379,8 @@
       "2026-12-15": 6,
       "2026-12-16": 2,
       "2026-12-17": 2,
-      "2026-12-18": 4
+      "2026-12-18": 4,
+      "2026-12-19": 2
     },
     "inici": {
       "2026-06-12": 9,
@@ -2888,7 +2894,7 @@
     {
       "name": "Chrome",
       "id": "Chrome",
-      "count": 1369
+      "count": 1370
     },
     {
       "name": "Safari",
@@ -2925,7 +2931,7 @@
     {
       "name": "Android",
       "id": "Android",
-      "count": 340
+      "count": 341
     },
     {
       "name": "iOS",
@@ -2952,7 +2958,7 @@
     {
       "name": "phone",
       "id": "phone",
-      "count": 627
+      "count": 628
     },
     {
       "name": "desktophd",
@@ -3051,7 +3057,7 @@
     {
       "name": "Desconegut",
       "id": "Desconegut",
-      "count": 828
+      "count": 830
     },
     {
       "name": "Google",
