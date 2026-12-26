@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-25T21:42:39.059559Z",
+  "generated": "2026-12-26T01:52:38.186491Z",
   "period": {
-    "start": "2025-12-25",
-    "end": "2026-12-25"
+    "start": "2025-12-26",
+    "end": "2026-12-26"
   },
-  "total": 2239,
+  "total": 2247,
   "total_unique": 0,
   "hits_by_day": [
     {
@@ -793,7 +793,11 @@
     },
     {
       "date": "2026-12-25",
-      "count": 0
+      "count": 7
+    },
+    {
+      "date": "2026-12-26",
+      "count": 1
     }
   ],
   "hits": [
@@ -803,7 +807,7 @@
     },
     {
       "path": "/en/resources/circus-schools-europe",
-      "count": 126
+      "count": 132
     },
     {
       "path": "/#que-fem",
@@ -835,7 +839,7 @@
     },
     {
       "path": "/en/resources/linkedin-artists",
-      "count": 50
+      "count": 51
     },
     {
       "path": "/#recursos",
@@ -919,18 +923,18 @@
     }
   ],
   "by_lang": {
-    "en": 877
+    "en": 884
   },
   "by_section": {
     "inici": 460,
-    "resources": 643,
+    "resources": 650,
     "#que-fem": 135,
     "#per-qui": 109,
     "#quisom": 93,
     "#com-treballem": 81,
     "#contacte": 68,
     "#recursos": 59,
-    "recursos": 173,
+    "recursos": 174,
     "comenca": 23,
     "per-a-qui": 23,
     "serveis": 17,
@@ -1110,7 +1114,9 @@
       "2026-12-20": 3,
       "2026-12-22": 1,
       "2026-12-23": 1,
-      "2026-12-24": 1
+      "2026-12-24": 1,
+      "2026-12-25": 5,
+      "2026-12-26": 1
     },
     "/#que-fem": {
       "2026-06-18": 5,
@@ -1432,7 +1438,8 @@
       "2026-12-21": 1,
       "2026-12-22": 1,
       "2026-12-23": 2,
-      "2026-12-24": 1
+      "2026-12-24": 1,
+      "2026-12-25": 1
     },
     "/#recursos": {
       "2026-06-22": 2,
@@ -2195,6 +2202,12 @@
       "2026-07-03": 1,
       "2026-07-06": 1
     },
+    "/recursos/copyright-imatges-quan-puc-usar": {
+      "2026-11-09": 1,
+      "2026-11-11": 1,
+      "2026-12-13": 1,
+      "2026-12-25": 1
+    },
     "/en/resources/music-schools-catalonia": {
       "2026-10-13": 2,
       "2026-10-17": 1,
@@ -2292,11 +2305,6 @@
       "2026-11-16": 1,
       "2026-11-17": 1,
       "2026-11-19": 1
-    },
-    "/recursos/copyright-imatges-quan-puc-usar": {
-      "2026-11-09": 1,
-      "2026-11-11": 1,
-      "2026-12-13": 1
     },
     "/en/resources/basic-contracts-musicians": {
       "2026-11-06": 1,
@@ -2487,7 +2495,9 @@
       "2026-12-21": 3,
       "2026-12-22": 2,
       "2026-12-23": 6,
-      "2026-12-24": 3
+      "2026-12-24": 3,
+      "2026-12-25": 6,
+      "2026-12-26": 1
     },
     "inici": {
       "2026-06-12": 9,
@@ -2651,7 +2661,8 @@
       "2026-11-24": 3,
       "2026-11-26": 2,
       "2026-12-13": 1,
-      "2026-12-24": 1
+      "2026-12-24": 1,
+      "2026-12-25": 1
     },
     "#que-fem": {
       "2026-06-18": 6,
@@ -3016,7 +3027,7 @@
     {
       "name": "Safari",
       "id": "Safari",
-      "count": 761
+      "count": 762
     },
     {
       "name": "Firefox",
@@ -3053,7 +3064,7 @@
     {
       "name": "iOS",
       "id": "iOS",
-      "count": 310
+      "count": 311
     },
     {
       "name": "Linux",
@@ -3075,7 +3086,7 @@
     {
       "name": "phone",
       "id": "phone",
-      "count": 649
+      "count": 650
     },
     {
       "name": "desktophd",
@@ -3112,7 +3123,7 @@
     {
       "name": "Germany",
       "id": "DE",
-      "count": 71
+      "count": 72
     },
     {
       "name": "Netherlands",
@@ -3179,7 +3190,7 @@
     {
       "name": "Google",
       "id": "Google",
-      "count": 394
+      "count": 397
     },
     {
       "name": "chatgpt.com",
@@ -3194,12 +3205,12 @@
     {
       "name": "www.bing.com",
       "id": "www.bing.com",
-      "count": 32
+      "count": 34
     },
     {
       "name": "www.ecosia.org",
       "id": "www.ecosia.org",
-      "count": 24
+      "count": 27
     },
     {
       "name": "www.perplexity.ai",
