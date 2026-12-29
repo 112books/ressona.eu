@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T10:08:28.249402Z",
+  "generated": "2026-12-29T18:20:58.793745Z",
   "period": {
     "start": "2025-12-29",
     "end": "2026-12-29"
@@ -3067,12 +3067,12 @@
     {
       "name": "Chrome",
       "id": "Chrome",
-      "count": 1416
+      "count": 1418
     },
     {
       "name": "Safari",
       "id": "Safari",
-      "count": 774
+      "count": 778
     },
     {
       "name": "Firefox",
@@ -3082,7 +3082,7 @@
     {
       "name": "Desconegut",
       "id": "Desconegut",
-      "count": 3
+      "count": 4
     },
     {
       "name": "Edge",
@@ -3099,17 +3099,17 @@
     {
       "name": "Windows",
       "id": "Windows",
-      "count": 573
+      "count": 574
     },
     {
       "name": "Android",
       "id": "Android",
-      "count": 372
+      "count": 373
     },
     {
       "name": "iOS",
       "id": "iOS",
-      "count": 321
+      "count": 326
     },
     {
       "name": "Linux",
@@ -3126,17 +3126,17 @@
     {
       "name": "desktop",
       "id": "desktop",
-      "count": 1254
+      "count": 1255
     },
     {
       "name": "phone",
       "id": "phone",
-      "count": 677
+      "count": 682
     },
     {
       "name": "desktophd",
       "id": "desktophd",
-      "count": 209
+      "count": 210
     },
     {
       "name": "tablet",
@@ -3158,12 +3158,12 @@
     {
       "name": "United States",
       "id": "US",
-      "count": 390
+      "count": 391
     },
     {
       "name": "United Kingdom",
       "id": "GB",
-      "count": 102
+      "count": 107
     },
     {
       "name": "Germany",
