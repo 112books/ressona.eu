@@ -43,6 +43,7 @@
         </div>
         {{ $hubURL := cond (eq $.Site.Language.Lang "en") "/en/resources/" "/recursos/" }}
         <a href="{{ $hubURL }}" class="footer-recursos-all">{{ i18n "footer_recursos_all" }}</a>
+        <a href="{{ if eq $.Site.Language.Lang "en" }}/en/the-map/{{ else }}/el-mapa/{{ end }}" class="footer-recursos-all">{{ if eq $.Site.Language.Lang "en" }}The live music map{{ else }}El mapa de la música en viu{{ end }} →</a>
       </div>
       <div class="footer-starter">
         {{ if eq .Site.Language.Lang "en" }}
