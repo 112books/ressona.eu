@@ -102,7 +102,17 @@ fieldset{border:1px solid var(--border);border-radius:10px;margin:12px 0;padding
 <h2>Del planter de Ressona</h2><div id="planter"></div>
 <div class="join"><b>Toques i no hi surts?</b>Explica'ns on i què, i ho afegim. <a href="https://ressona.eu/#contacte">Escriu a Ressona</a></div>
 <details><summary>Com està feta aquesta base</summary><div id="about"></div></details>
-</aside><div id="map" role="application" aria-label="Mapa dels espais amb concerts"></div></main>
+</aside><div id="map" role="application" aria-label="Mapa dels espais amb concerts"></div></main><footer class="peu">
+<span>© Ressona 2027</span>
+<nav aria-label="Informació legal"><a href="https://ressona.eu/legal/avis-legal/">Avís legal</a><a href="https://ressona.eu/legal/privacitat/">Privacitat</a><a href="https://ressona.eu/legal/cookies/">Galetes</a><a href="https://ressona.eu/legal/accessibilitat/">Accessibilitat</a></nav>
+<nav aria-label="Ressona"><a href="https://ressona.eu/el-mapa/">El mapa</a><a href="https://www.instagram.com/ressona_identitat_digital/" target="_blank" rel="noopener">Instagram</a><a href="https://t.me/ressona_artistes" target="_blank" rel="noopener">Telegram</a><a href="mailto:hola@ressona.eu">hola@ressona.eu</a></nav>
+<span>Powered by <a href="https://linuxbcn.com" target="_blank" rel="noopener">LinuxBCN</a></span>
+</footer>
+<style>.peu{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:4px 22px;padding:7px 16px;border-top:1px solid var(--border);background:var(--bg);color:var(--dim);font-size:12px}
+.peu nav{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 14px}.peu a{color:var(--text);text-decoration:none}.peu a:hover{color:var(--gold);text-decoration:underline}
+@media (max-width:760px) and (orientation:portrait){.peu{flex-direction:column;gap:10px;padding:20px 16px;font-size:13px}.peu a{display:inline-block;padding:6px 0}}
+@media (orientation:landscape) and (max-height:500px){.peu{font-size:10px;padding:3px 8px;gap:2px 12px}}</style>
+
 <dialog id="add" aria-labelledby="addTitle"><form id="addForm">
 <h3 id="addTitle">Fes-te veure al mapa</h3>
 <fieldset><legend>Qui ets?</legend><label class="check"><input type="radio" name="who" value="venue" checked> Una sala, un casal o una entitat que programa</label>
