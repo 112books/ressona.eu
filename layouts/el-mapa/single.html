@@ -1,6 +1,6 @@
 {{ define "main" }}
 {{ $en := eq .Language.Lang "en" }}
-<style>@media(max-width:520px){.service-page__title{font-size:2.1rem}}.service-page__section details summary{padding:8px 0;cursor:pointer}.service-page__section h3{margin:26px 0 6px;font-size:1.05rem}.service-page__section h3:first-of-type{margin-top:0}.service-page__section details{margin:10px 0}</style>
+<style>.mapa-cta{position:relative;padding:64px 24px;background:linear-gradient(rgba(80,19,69,.38),rgba(80,19,69,.62)),url(/img/mapa-fons.jpg) 55% 60%/cover;filter:saturate(1.15);text-shadow:0 1px 8px rgba(0,0,0,.6)}.mapa-cta .service-page__cta-btn{background:rgba(80,19,69,.85)}.mapa-cta small{position:absolute;right:8px;bottom:4px;font-size:.65rem;opacity:.75}@media(max-width:520px){.service-page__title{font-size:2.1rem}}.service-page__section details summary{padding:8px 0;cursor:pointer}.service-page__section h3{margin:26px 0 6px;font-size:1.05rem}.service-page__section h3:first-of-type{margin-top:0}.service-page__section details{margin:10px 0}</style>
 <div class="service-page">
   <div class="service-page__inner">
     <header class="service-page__header">
@@ -8,9 +8,10 @@
       <p class="service-page__tagline">{{ .Params.tagline }}</p>
     </header>
     <div class="service-page__body">
-      <div class="service-page__cta">
+      <div class="service-page__cta mapa-cta">
         <p>{{ .Params.intro }}</p>
         <a class="service-page__cta-btn" href="/mapa/">{{ if $en }}Open the map{{ else }}Obre el mapa{{ end }}</a>
+        <small>© OpenStreetMap</small>
       </div>
       {{ .Content }}
       <div class="service-page__cta">
