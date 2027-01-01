@@ -55,7 +55,7 @@ Some styles and dates are inferred from the text of each event and may be wrong.
 ## How to get on it
 
 ### Bands, solo artists and record labels
-Tell us where and when you play. If you have a calendar or a gig page, the address is enough: no need to tell us every time.
+Tell us where and when you play, and send us your Bandcamp if you have one. If you have a calendar or a gig page, the address is enough: no need to tell us every time.
 
 ### Concert halls, theatres, auditoriums and stadiums
 Share your website's calendar (.ics) and you won't need to send us anything again. If you only have RSS, send it anyway and we'll see how to connect it. Concerts appear with a link to your page, where people can find tickets.

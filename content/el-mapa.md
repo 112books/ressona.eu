@@ -64,7 +64,7 @@ Alguns estils i dates els deduïm del text de cada activitat i poden tenir error
 ## Com sortir-hi
 
 ### Si sou un grup, toqueu en solitari o sou un segell discogràfic
-Expliqueu-nos on i quan actueu. Si teniu un calendari o una pàgina de concerts, en tindrem prou amb l'adreça: no caldrà que ens aviseu cada vegada.
+Expliqueu-nos on i quan actueu, i passeu-nos el vostre Bandcamp si en teniu. Si teniu un calendari o una pàgina de concerts, en tindrem prou amb l'adreça: no caldrà que ens aviseu cada vegada.
 
 ### Si sou una sala de concerts, un teatre, un auditori o un estadi
 Compartiu-nos el calendari (.ics) del vostre web i no ens haureu de tornar a enviar res. Si només teniu RSS, passeu-nos-el igualment i mirarem com connectar-lo. Els concerts hi surten amb l'enllaç a la vostra pàgina, on la gent trobarà les entrades.
