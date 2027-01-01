@@ -63,7 +63,7 @@ fieldset{border:1px solid var(--border);border-radius:10px;margin:12px 0;padding
 .leaflet-tooltip-top:before{border-top-color:var(--bg-alt)!important}
 .leaflet-control-attribution{background:rgba(43,59,65,.85)!important;color:var(--dim)!important}
 @media(max-width:760px){body{height:auto}main{flex-direction:column-reverse}aside{width:100%;border:0}#map{height:65vh;flex:none}.kicker,.legend{display:none}header{padding:12px 16px}}
-</style><style>.join:has(#openAdd),h2:has(+.act),.act,h2:has(+#key),#key,h2:has(+#planter),#planter{display:none}@media(max-width:760px){body{height:auto;min-height:100vh}main{flex-direction:column}#map{order:-1;flex:none;height:60vh}aside{width:auto;border-right:0}}</style><style>.leaflet-tile-pane{filter:invert(1) hue-rotate(180deg) grayscale(.85) brightness(.85) contrast(.9)}</style></head><body>
+</style><style>.locate{width:30px;height:30px;padding:4px;border:0;border-radius:4px;background:#fff;color:#22262a;display:flex;align-items:center;justify-content:center}.locate:hover{background:#f4f4f4}.locate[aria-pressed=true]{background:var(--gold)}.join:has(#openAdd),h2:has(+.act),.act,h2:has(+#key),#key,h2:has(+#planter),#planter{display:none}@media(max-width:760px){body{height:auto;min-height:100vh}main{flex-direction:column}#map{order:-1;flex:none;height:60vh}aside{width:auto;border-right:0}}</style><style>.leaflet-tile-pane{filter:invert(1) hue-rotate(180deg) grayscale(.85) brightness(.85) contrast(.9)}</style></head><body>
 <header><div class="top">
 <a class="brand" href="https://ressona.eu/" aria-label="Ressona"><span class="flip-r">R</span><span class="brand-grad">e<span class="up">s</span><span class="down">s</span><span class="down">o</span>na</span></a>
 <h1>Què sona a Catalunya · pròxims mesos</h1><span class="kicker">Mapa de prova</span></div>
@@ -213,13 +213,24 @@ draw=()=>{base();if(!me)return;
   const next=list.find(e=>e[0]>=today),open=list[0],when=next?short(next[0])+' · '+esc(next[2]):'fins al '+short(open[1])+' · '+esc(open[2]);
   b.innerHTML='<span class="row"><span>'+esc(v.n)+'</span><span>'+far(m)+'</span></span><span class="sub">'+when+'</span>';
   b.onclick=()=>{map.setView(v.p,16);markers[v.n]&&markers[v.n].openPopup()};li.append(b);$('rank').append(li)})};
-const off=()=>{me=null;here_.clearLayers();button.setAttribute('aria-pressed','false');note.textContent='';draw()};
+// El mateix botó sobre el mapa: al mòbil el de la llista queda a sota i no es veu.
+let pin;
+const Locate=L.control({position:'topright'});
+Locate.onAdd=()=>{const box=L.DomUtil.create('div','leaflet-bar');pin=L.DomUtil.create('button','locate',box);
+ pin.type='button';pin.title='Centra el mapa on soc';pin.setAttribute('aria-label',pin.title);pin.setAttribute('aria-pressed','false');
+ pin.innerHTML='<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="1.5" fill="currentColor"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4"/></svg>';
+ L.DomEvent.on(box,'click',L.DomEvent.stop);L.DomEvent.on(pin,'click',()=>button.onclick());return box};
+Locate.addTo(map);
+const press=on=>{button.setAttribute('aria-pressed',on);pin.setAttribute('aria-pressed',on)};
+// L'avís surt al costat de la llista i també sobre el mapa.
+const say=text=>{note.textContent=text;L.popup().setLatLng(map.getCenter()).setContent(esc(text)).openOn(map)};
+const off=()=>{me=null;here_.clearLayers();press(false);note.textContent='';draw()};
 button.onclick=()=>{if(me)return off();
- if(!navigator.geolocation){note.textContent='Aquest navegador no sap dir on ets.';return}
+ if(!navigator.geolocation)return say('Aquest navegador no sap dir on ets.');
  note.textContent='Buscant on ets…';
- navigator.geolocation.getCurrentPosition(p=>{me=[p.coords.latitude,p.coords.longitude];button.setAttribute('aria-pressed','true');note.textContent='';
+ navigator.geolocation.getCurrentPosition(p=>{me=[p.coords.latitude,p.coords.longitude];press(true);note.textContent='';
    town='';$('town').value='';here_.clearLayers();L.circleMarker(me,{radius:8,color:'#fff',weight:3,fillColor:'#fdbf68',fillOpacity:1}).bindTooltip('Ets aquí').addTo(here_);
    draw();drawPlaces();map.setView(me,15)},
-  ()=>{note.textContent='No hem pogut saber on ets. Cal que donis permís al navegador.'},{timeout:10000,maximumAge:60000})};
+  ()=>say('No hem pogut saber on ets. Cal que donis permís al navegador.'),{timeout:10000,maximumAge:60000})};
 })();
 </script></body></html>
