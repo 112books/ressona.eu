@@ -63,7 +63,7 @@ fieldset{border:1px solid var(--border);border-radius:10px;margin:12px 0;padding
 .leaflet-tooltip-top:before{border-top-color:var(--bg-alt)!important}
 .leaflet-control-attribution{background:rgba(43,59,65,.85)!important;color:var(--dim)!important}
 @media(max-width:760px){body{height:auto}main{flex-direction:column-reverse}aside{width:100%;border:0}#map{height:65vh;flex:none}.kicker,.legend{display:none}header{padding:12px 16px}}
-</style><style>.locate{width:30px;height:30px;padding:4px;border:0;border-radius:4px;background:#fff;color:#22262a;display:flex;align-items:center;justify-content:center}.locate:hover{background:#f4f4f4}.locate[aria-pressed=true]{background:var(--gold)}.join:has(#openAdd),h2:has(+.act),.act,h2:has(+#key),#key,h2:has(+#planter),#planter{display:none}</style><style>.leaflet-tile-pane{filter:invert(1) hue-rotate(180deg) grayscale(.85) brightness(.85) contrast(.9)}</style><style>#mapform{max-height:90vh;overflow:auto;width:min(520px,94vw)}#mapform textarea{display:block;width:100%;font:inherit;color:inherit;background:transparent;border:1px solid var(--border);border-radius:12px;padding:6px 12px}#mapform [hidden]{display:none}</style><style>.mark i{width:5px;height:5px;border:1px solid rgba(255,255,255,.4);background:transparent;margin:3px}</style><style>/* Mòbils i tauletes. Capçalera compacta: els estils en una sola fila que llisca. */
+</style><style>.locate{width:30px;height:30px;padding:4px;border:0;border-radius:4px;background:#fff;color:#22262a;display:flex;align-items:center;justify-content:center}.locate:hover{background:#f4f4f4}.locate[aria-pressed=true]{background:var(--gold)}.join:has(#openAdd),h2:has(+.act),.act,h2:has(+#key),#key,h2:has(+#planter),#planter{display:none}</style><style>.leaflet-tile-pane{filter:invert(1) hue-rotate(180deg) grayscale(.85) brightness(.85) contrast(.9)}</style><style>#mapform{max-height:90vh;overflow:auto;width:min(520px,94vw)}#mapform textarea{display:block;width:100%;font:inherit;color:inherit;background:transparent;border:1px solid var(--border);border-radius:12px;padding:6px 12px}#mapform [hidden]{display:none}</style><style>/* Mòbils i tauletes. Capçalera compacta: els estils en una sola fila que llisca. */
 @media (max-width:760px),(max-height:500px){
   header{padding:8px 12px}.top{gap:4px 12px}.brand{font-size:22px}h1{font-size:15px}.kicker{display:none}
   .leaflet-control-attribution{font-size:9px;line-height:1.25}
@@ -173,7 +173,7 @@ function draw(){layer.clearLayers();markers={};
  const v=D.venues.find(x=>x.n===venue);
  if(v){const b=document.createElement('button');b.textContent='Ves a '+venue;b.onclick=()=>{style=-1;month=0;day='';town='';$('town').value='';drawPlaces();$('month').value=0;$('day').value='';draw();map.setView(v.p,15);markers[v.n].openPopup()};d.append(b)}
  $('planter').append(d)});
-const places=L.layerGroup().addTo(map),on=new Set([0,1,2,3,8,9]);
+const places=L.layerGroup().addTo(map),on=new Set([]);
 function drawPlaces(){places.clearLayers();const list=D.places.filter(p=>on.has(p.k)&&here(p));
  list.forEach(p=>L.marker(p.p,{icon:L.divIcon({className:'mark',html:'<i></i>',iconSize:[12,12]}),keyboard:false})
   .bindTooltip(esc(p.n),{direction:'top'})
@@ -337,7 +337,4 @@ box.querySelector('button').onclick=()=>dlg.showModal();
 // «…/mapa/#sortir» i «…/mapa/#patrocini» obren directament el formulari, amb l'opció triada.
 const fromLink=()=>{const m={'#sortir':'sortir','#patrocini':'patrocinar'}[location.hash];if(m&&!dlg.open){form.elements.motiu.value=m;pick();dlg.showModal()}};addEventListener('hashchange',fromLink);fromLink();
 })();
-
-const near_=()=>{const show=town||map.getZoom()>=11;show?map.addLayer(places):map.removeLayer(places)};
-map.on('zoomend',near_);$('town').addEventListener('change',near_);near_();
-$('silent').insertAdjacentHTML('afterend','<p class="sub">Els equipaments es veuen en apropar el mapa o triar una comarca.</p>');</script><script data-goatcounter="https://ressona.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script></body></html>
+</script><script data-goatcounter="https://ressona.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script></body></html>
