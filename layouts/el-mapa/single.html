@@ -1,0 +1,22 @@
+{{ define "main" }}
+<style>@media(max-width:520px){.service-page__title{font-size:2.1rem}}.service-page__section details summary{padding:8px 0;cursor:pointer}.service-page__section h3{margin:26px 0 6px;font-size:1.05rem}.service-page__section h3:first-of-type{margin-top:0}.service-page__section details{margin:10px 0}</style>
+<div class="service-page">
+  <div class="service-page__inner">
+    <header class="service-page__header">
+      <h1 class="service-page__title">{{ .Title }}</h1>
+      <p class="service-page__tagline">{{ .Params.tagline }}</p>
+    </header>
+    <div class="service-page__body">
+      <div class="service-page__cta">
+        <p>{{ .Params.intro }}</p>
+        <a class="service-page__cta-btn" href="/mapa/">Obre el mapa</a>
+      </div>
+      {{ .Content }}
+      <div class="service-page__cta">
+        <p>Programes, toques o edites música? Sortir al mapa és gratuït.</p>
+        <a class="service-page__cta-btn" href="/mapa/#sortir">Vull sortir-hi</a>
+      </div>
+    </div>
+  </div>
+</div>
+{{ end }}

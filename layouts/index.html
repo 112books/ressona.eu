@@ -9,6 +9,14 @@
   </div>
 </section>
 
+{{ if eq .Site.Language.Lang "ca" }}
+<aside id="mapa-nou" style="background:var(--red,#501345);display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:center;padding:18px 24px;text-align:center">
+  <p style="margin:0"><strong>Nou:</strong> el mapa de la música en viu a Catalunya.</p>
+  <a class="service-page__cta-btn" style="margin:0;padding:8px 18px" href="/mapa/">Obre el mapa</a>
+  <a class="service-page__cta-btn" style="margin:0;padding:8px 18px" href="/el-mapa/">Com sortir-hi</a>
+</aside>
+{{ end }}
+
 <section class="section section--dark section-reveal" id="que-fem">
   <div class="section-inner">
     <p class="section-label">{{ i18n "section_que_fem_label" }}</p>
