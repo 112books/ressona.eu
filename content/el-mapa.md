@@ -67,7 +67,7 @@ Alguns estils i dates els deduïm del text de cada activitat i poden tenir error
 Expliqueu-nos on i quan actueu. Si teniu un calendari o una pàgina de concerts, en tindrem prou amb l'adreça: no caldrà que ens aviseu cada vegada.
 
 ### Si sou una sala de concerts, un teatre, un auditori o un estadi
-Compartiu-nos el calendari (.ics o RSS) del vostre web. Els concerts hi surten amb l'enllaç a la vostra pàgina, on la gent trobarà les entrades.
+Compartiu-nos el calendari (.ics) del vostre web i no ens haureu de tornar a enviar res. Si només teniu RSS, passeu-nos-el igualment i mirarem com connectar-lo. Els concerts hi surten amb l'enllaç a la vostra pàgina, on la gent trobarà les entrades.
 
 ### Si sou un bar, restaurant o espai on es programa música
 Encara que sigui un cop al mes. Si no teniu web, ens podeu enviar els cartells.
@@ -92,16 +92,18 @@ El mapa s'ha de sostenir. Ho faran els qui en treuen més negoci: les grans sale
 
 Més endavant hi haurà una eina de pagament per consultar l'històric i les coincidències, adreçada a qui programa.
 
-
+<a class="service-page__cta-btn" href="/mapa/#patrocini">Demanar pressupost de patrocini</a>
 
 </section>
 
 <section class="service-page__section">
 
 ## No teniu on publicar l'agenda?
+<a href="https://envelat.linuxbcn.com/" target="_blank" rel="noopener"><img src="/img/envelat.svg" alt="Logotip d’Envelat" width="96" height="96"></a>
+
 **Envelat** és el nostre programari lliure d'agenda i gestió d'esdeveniments per a WordPress, pensat per a ateneus, centres cívics i teatres. Proveu la demo a [envelat.linuxbcn.com](https://envelat.linuxbcn.com/). Si necessiteu ajuda per instal·lar-lo, LinuxBCN us la pot donar.
 
-
+<a class="service-page__cta-btn" href="https://envelat.linuxbcn.com/" target="_blank" rel="noopener">Proveu Envelat</a>
 
 </section>
 

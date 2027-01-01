@@ -58,7 +58,7 @@ Some styles and dates are inferred from the text of each event and may be wrong.
 Tell us where and when you play. If you have a calendar or a gig page, the address is enough: no need to tell us every time.
 
 ### Concert halls, theatres, auditoriums and stadiums
-Share your website's calendar (.ics or RSS). Concerts appear with a link to your page, where people can find tickets.
+Share your website's calendar (.ics) and you won't need to send us anything again. If you only have RSS, send it anyway and we'll see how to connect it. Concerts appear with a link to your page, where people can find tickets.
 
 ### Bars, restaurants and any place that programmes music
 Even if it's once a month. If you have no website, send us your posters.
@@ -80,12 +80,18 @@ The map has to pay its way. That will be done by those who make the most busines
 
 Later there will be a paid tool to look up the history and clashes, aimed at programmers.
 
+<a class="service-page__cta-btn" href="/mapa/#patrocini">Ask for a sponsorship quote</a>
+
 </section>
 
 <section class="service-page__section">
 
 ## Nowhere to publish your programme?
+<a href="https://envelat.linuxbcn.com/" target="_blank" rel="noopener"><img src="/img/envelat.svg" alt="Envelat logo" width="96" height="96"></a>
+
 **Envelat** is our free events calendar and management software for WordPress, designed for community centres, civic centres and theatres. Try the demo at [envelat.linuxbcn.com](https://envelat.linuxbcn.com/). If you need help installing it, LinuxBCN can provide it.
+
+<a class="service-page__cta-btn" href="https://envelat.linuxbcn.com/" target="_blank" rel="noopener">Try Envelat</a>
 
 </section>
 

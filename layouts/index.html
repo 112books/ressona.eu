@@ -9,13 +9,6 @@
   </div>
 </section>
 
-{{ $en := eq .Site.Language.Lang "en" }}
-<aside id="mapa-nou" style="background:var(--red,#501345);display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:center;padding:18px 24px;text-align:center">
-  <p style="margin:0"><strong>{{ if $en }}New:</strong> the map of live music in Catalonia.{{ else }}Nou:</strong> el mapa de la música en viu a Catalunya.{{ end }}</p>
-  <a class="service-page__cta-btn" style="margin:0;padding:8px 18px" href="/mapa/">{{ if $en }}Open the map{{ else }}Obre el mapa{{ end }}</a>
-  <a class="service-page__cta-btn" style="margin:0;padding:8px 18px" href="{{ if $en }}/en/the-map/{{ else }}/el-mapa/{{ end }}">{{ if $en }}How to get on it{{ else }}Com sortir-hi{{ end }}</a>
-</aside>
-
 <section class="section section--dark section-reveal" id="que-fem">
   <div class="section-inner">
     <p class="section-label">{{ i18n "section_que_fem_label" }}</p>

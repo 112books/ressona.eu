@@ -3205,3 +3205,15 @@ img, svg { display: block; }
   .nav-links a svg { display: none; }
   .header-lang { margin-left: 12px; }
 }
+/* Pestanya del mapa: penja de dalt i, en baixar, de sota el menú. */
+.mapa-tab { position: absolute; top: 0; right: 24px; display: flex; align-items: center; gap: 8px; min-height: 34px; padding: 6px 16px;
+  background: var(--gold); color: #22262a; font-size: 0.85rem; font-weight: 500; border-radius: 0 0 14px 14px; box-shadow: 0 6px 18px rgba(0,0,0,.28);
+  animation: mapa-tab-in .7s cubic-bezier(.34,1.56,.64,1) .8s both; }
+.mapa-tab:hover { color: #22262a; opacity: 1; padding-top: 12px; }
+.header-scrolled .mapa-tab { top: 100%; }
+.mapa-tab__dot { width: 8px; height: 8px; border-radius: 50%; background: var(--red, #501345); animation: mapa-tab-pulse 1.8s ease-out 1.6s 3; }
+@keyframes mapa-tab-in { from { transform: translateY(-110%); } to { transform: translateY(0); } }
+@keyframes mapa-tab-pulse { 0% { box-shadow: 0 0 0 0 rgba(80,19,69,.6); } 100% { box-shadow: 0 0 0 9px rgba(80,19,69,0); } }
+@media (max-width: 768px) { .mapa-tab { right: 50%; translate: 50% 0; white-space: nowrap; font-size: 0.75rem; min-height: 30px; padding: 4px 14px; } }
+@media (prefers-reduced-motion: reduce) { .mapa-tab, .mapa-tab__dot { animation: none; } }
+@media (max-width: 768px) { .site-header:has(.mapa-tab):not(.header-scrolled) { padding-top: 46px; } }
