@@ -4,6 +4,7 @@ tagline: "El teu estil no importa, tot és cultura."
 intro: "Concerts i actuacions d'arreu del país en un sol mapa: què sona, on i quan."
 description: "El mapa de la música en viu a Catalunya: concerts, sales, entitats i botigues de discos."
 type: "el-mapa"
+translationKey: "el-mapa"
 ---
 
 <section class="service-page__section">
@@ -18,6 +19,9 @@ Un mapa de la música en viu, per comarques, per estils i per dates, que es posa
 <section class="service-page__section">
 
 ## A qui serveix
+
+### A qui busca música
+Per saber què sona a prop, quin dia i on, de l'estil que t'agrada, i descobrir sales, entitats i artistes que no coneixies.
 
 ### A qui programa
 Per no contraprogramar i programar millor: abans de tancar una data, mira què hi ha aquell dia a la zona i quins estils hi són poc presents.

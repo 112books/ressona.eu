@@ -39,6 +39,14 @@
     <p class="recursos-hub__desc">{{ .Description }}</p>
 
     {{/* ── Category nav ────────────────────────────────── */}}
+    <div class="service-page__cta" style="display:flex;flex-direction:column;align-items:center;gap:8px">
+      <h2>For programmers and venues</h2>
+      <p><strong>The Ressona map:</strong> get your programme known, free of charge.<br>
+      <strong>Envelat:</strong> events calendar and management, free software.</p>
+      <a class="service-page__cta-btn" href="/en/the-map/">The map</a>
+      <a class="service-page__cta-btn" href="https://envelat.linuxbcn.com/" target="_blank" rel="noopener">Envelat</a>
+    </div>
+
     <nav class="recursos-cat-nav" aria-label="Resource categories">
       {{ range $cats }}
       {{ $catPages := where $allPages ".Params.category" .slug | append (where $allPages ".Params.categories" "intersect" (slice .slug)) }}

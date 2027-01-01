@@ -3196,3 +3196,12 @@ img, svg { display: block; }
   .nl-modal__box { padding: 32px 24px 24px; }
   .nl-modal__title { font-size: 1.2rem; }
 }
+
+/* Menú entre 900 i 1480 px: més junt perquè no es talli. */
+@media (min-width: 900px) and (max-width: 1480px) {
+  .site-header, .header-scrolled { padding-left: 24px; padding-right: 24px; }
+  .nav-links { gap: 14px; }
+  .nav-links a { font-size: 0.82rem; letter-spacing: 0.04em; gap: 4px; }
+  .nav-links a svg { display: none; }
+  .header-lang { margin-left: 12px; }
+}
