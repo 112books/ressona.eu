@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-10 -13 148 148">
+  <style>
+    .envlogo-line {
+      fill: none;
+      stroke: #fdbf68;
+      stroke-width: 4;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+    .envlogo-symbol {
+      fill: none;
+      stroke: #fdbf68;
+      stroke-width: 3;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      opacity: 0;
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: envlogo-appear 5s ease-in-out infinite;
+    }
+    .envlogo-music { animation-delay: .4s; }
+    .envlogo-theatre { animation-delay: 1.2s; }
+    .envlogo-art { animation-delay: 2s; }
+    .envlogo-cinema { animation-delay: 2.8s; }
+
+    @keyframes envlogo-appear {
+      0%, 10% { opacity: 0; transform: scale(.2) translateY(8px); }
+      20%, 65% { opacity: 1; transform: scale(1) translateY(0); }
+      80%, 100% { opacity: 0; transform: scale(.2) translateY(-8px); }
+    }
+    .envlogo-star {
+      transform-origin: 64px 82px;
+      animation: envlogo-pulse 2s ease-in-out infinite;
+    }
+    @keyframes envlogo-pulse {
+      0%,100% { transform: scale(1); }
+      50% { transform: scale(1.13); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .envlogo-symbol, .envlogo-star { animation: none; }
+      .envlogo-symbol { opacity: 1; }
+    }
+  </style>
+
+  <!-- Calendari -->
+  <rect class="envlogo-line" x="19" y="35" width="90" height="77" rx="10"/>
+  <path class="envlogo-line" d="M19 54 H109"/>
+  <path class="envlogo-line" d="M43 25 V43 M85 25 V43"/>
+
+  <!-- Estel central -->
+  <path class="envlogo-line envlogo-star"
+    d="M64 65 L69 76 L81 78 L72 86
+       L74 98 L64 92 L54 98 L56 86
+       L47 78 L59 76 Z"/>
+
+  <!-- Música -->
+  <g class="envlogo-symbol envlogo-music">
+    <path d="M115 21 V2 L133 -2 V17"/>
+    <path d="M115 7 L133 3"/>
+    <ellipse cx="110" cy="22" rx="5.5" ry="4.2" fill="#fdbf68"/>
+    <ellipse cx="128" cy="18" rx="5.5" ry="4.2" fill="#fdbf68"/>
+  </g>
+
+  <!-- Teatre -->
+  <g transform="translate(-14 0)">
+  <g class="envlogo-symbol envlogo-theatre">
+    <path d="M7 68 Q17 59 26 68 Q26 82 17 85 Q8 81 7 68Z"/>
+    <path d="M10 72 L14 70 M20 70 L23 72 M12 79 Q17 82 21 78"/>
+  </g>
+  </g>
+
+  <!-- Arts visuals -->
+  <g class="envlogo-symbol envlogo-art">
+    <path d="M126 82 C133 82 137 88 136 94 C135 101 128 96 126 101 C124 105 130 108 125 111 C119 114 114 106 114 98 C114 89 119 82 126 82 Z"/>
+    <circle cx="120.5" cy="94" r="2" fill="#fdbf68" stroke="none"/>
+    <circle cx="125.5" cy="89" r="2" fill="#fdbf68" stroke="none"/>
+    <circle cx="131" cy="92.5" r="2" fill="#fdbf68" stroke="none"/>
+  </g>
+
+  <!-- Cinema -->
+  <g transform="translate(-6 -2)">
+  <g class="envlogo-symbol envlogo-cinema">
+    <rect x="5" y="13" width="23" height="16" rx="3"/>
+    <path d="M5 19 H28 M12 13 L17 19 M21 13 L26 19"/>
+  </g>
+  </g>
+</svg>
